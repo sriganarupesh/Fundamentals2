@@ -1,0 +1,14 @@
+<mvc:View
+    controllerName="fundamentals.controller.Fundamentals"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="page" title="Fundamentals">
+    <content>
+    <Text id="_IDGenText" text="this is project3 in fiori"></Text>
+    <Text id="_IDGenText1" text="today topic is sap ui5 controls"></Text>
+    <Text id="_IDGenText2" text="Rupesh"level ="H1"/></Text>
+    </content>
+    </Page>
+</mvc:View>
+
